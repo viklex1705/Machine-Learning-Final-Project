@@ -1,0 +1,525 @@
+{
+  "n": 440,
+  "columns": [
+    "Channel",
+    "Region",
+    "Fresh",
+    "Milk",
+    "Grocery",
+    "Frozen",
+    "Detergents_Paper",
+    "Delicassen",
+    "Channel_label",
+    "Region_label"
+  ],
+  "missing": {
+    "Channel": 0,
+    "Region": 0,
+    "Fresh": 0,
+    "Milk": 0,
+    "Grocery": 0,
+    "Frozen": 0,
+    "Detergents_Paper": 0,
+    "Delicassen": 0,
+    "Channel_label": 0,
+    "Region_label": 0
+  },
+  "exact_duplicates": 0,
+  "spending_duplicates": 0,
+  "channel_counts": {
+    "Horeca": 298,
+    "Retail": 142
+  },
+  "region_counts": {
+    "Other": 316,
+    "Lisbon": 77,
+    "Oporto": 47
+  },
+  "zero_counts": {
+    "Fresh": 0,
+    "Milk": 0,
+    "Grocery": 0,
+    "Frozen": 0,
+    "Detergents_Paper": 0,
+    "Delicassen": 0
+  },
+  "summary": {
+    "Fresh": {
+      "count": 440.0,
+      "mean": 12000.3,
+      "std": 12647.33,
+      "min": 3.0,
+      "25%": 3127.75,
+      "50%": 8504.0,
+      "75%": 16933.75,
+      "max": 112151.0
+    },
+    "Milk": {
+      "count": 440.0,
+      "mean": 5796.27,
+      "std": 7380.38,
+      "min": 55.0,
+      "25%": 1533.0,
+      "50%": 3627.0,
+      "75%": 7190.25,
+      "max": 73498.0
+    },
+    "Grocery": {
+      "count": 440.0,
+      "mean": 7951.28,
+      "std": 9503.16,
+      "min": 3.0,
+      "25%": 2153.0,
+      "50%": 4755.5,
+      "75%": 10655.75,
+      "max": 92780.0
+    },
+    "Frozen": {
+      "count": 440.0,
+      "mean": 3071.93,
+      "std": 4854.67,
+      "min": 25.0,
+      "25%": 742.25,
+      "50%": 1526.0,
+      "75%": 3554.25,
+      "max": 60869.0
+    },
+    "Detergents_Paper": {
+      "count": 440.0,
+      "mean": 2881.49,
+      "std": 4767.85,
+      "min": 3.0,
+      "25%": 256.75,
+      "50%": 816.5,
+      "75%": 3922.0,
+      "max": 40827.0
+    },
+    "Delicassen": {
+      "count": 440.0,
+      "mean": 1524.87,
+      "std": 2820.11,
+      "min": 3.0,
+      "25%": 408.25,
+      "50%": 965.5,
+      "75%": 1820.25,
+      "max": 47943.0
+    }
+  },
+  "skewness": {
+    "Fresh": 2.561,
+    "Milk": 4.054,
+    "Grocery": 3.587,
+    "Frozen": 5.908,
+    "Detergents_Paper": 3.632,
+    "Delicassen": 11.152
+  },
+  "outlier_clients": 42,
+  "outlier_by_variable": {
+    "Fresh": 16,
+    "Milk": 4,
+    "Grocery": 2,
+    "Frozen": 10,
+    "Detergents_Paper": 2,
+    "Delicassen": 14
+  },
+  "outlier_bounds_log": {
+    "Fresh": [
+      5.515261441360295,
+      12.27023993498294
+    ],
+    "Milk": [
+      5.018154625144096,
+      11.19809787524089
+    ],
+    "Grocery": [
+      5.2767801286490625,
+      11.672247953395175
+    ],
+    "Frozen": [
+      4.263294201710908,
+      10.523907316974588
+    ],
+    "Detergents_Paper": [
+      1.4680784549637709,
+      12.35850580150043
+    ],
+    "Delicassen": [
+      3.774886438000116,
+      9.746712379691576
+    ]
+  },
+  "selection": [
+    {
+      "k": 2,
+      "kmeans_inertia": 1844.0640687542113,
+      "kmeans_silhouette": 0.2903284869973543,
+      "hierarchical_silhouette": 0.25849531748001764,
+      "kmeans_sizes": [
+        252,
+        188
+      ],
+      "hierarchical_sizes": [
+        262,
+        178
+      ]
+    },
+    {
+      "k": 3,
+      "kmeans_inertia": 1553.3395380406248,
+      "kmeans_silhouette": 0.2591994183877636,
+      "hierarchical_silhouette": 0.2546567404941345,
+      "kmeans_sizes": [
+        81,
+        212,
+        147
+      ],
+      "hierarchical_sizes": [
+        262,
+        125,
+        53
+      ]
+    },
+    {
+      "k": 4,
+      "kmeans_inertia": 1386.8627413918173,
+      "kmeans_silhouette": 0.1884954525130424,
+      "hierarchical_silhouette": 0.2020795686473931,
+      "kmeans_sizes": [
+        61,
+        129,
+        132,
+        118
+      ],
+      "hierarchical_sizes": [
+        54,
+        208,
+        125,
+        53
+      ]
+    },
+    {
+      "k": 5,
+      "kmeans_inertia": 1266.1493615004883,
+      "kmeans_silhouette": 0.1915850843191521,
+      "hierarchical_silhouette": 0.20254726415449098,
+      "kmeans_sizes": [
+        90,
+        96,
+        54,
+        100,
+        100
+      ],
+      "hierarchical_sizes": [
+        54,
+        208,
+        125,
+        35,
+        18
+      ]
+    },
+    {
+      "k": 6,
+      "kmeans_inertia": 1174.5161416736219,
+      "kmeans_silhouette": 0.19286411158154607,
+      "hierarchical_silhouette": 0.17070717535560317,
+      "kmeans_sizes": [
+        85,
+        112,
+        87,
+        81,
+        19,
+        56
+      ],
+      "hierarchical_sizes": [
+        54,
+        58,
+        150,
+        125,
+        35,
+        18
+      ]
+    },
+    {
+      "k": 7,
+      "kmeans_inertia": 1086.3586999563133,
+      "kmeans_silhouette": 0.19577973280303204,
+      "hierarchical_silhouette": 0.1633381633179497,
+      "kmeans_sizes": [
+        20,
+        41,
+        48,
+        89,
+        84,
+        118,
+        40
+      ],
+      "hierarchical_sizes": [
+        54,
+        58,
+        150,
+        49,
+        76,
+        35,
+        18
+      ]
+    },
+    {
+      "k": 8,
+      "kmeans_inertia": 1022.1886221164743,
+      "kmeans_silhouette": 0.1920455457133806,
+      "hierarchical_silhouette": 0.14821716334902965,
+      "kmeans_sizes": [
+        107,
+        90,
+        24,
+        32,
+        45,
+        45,
+        86,
+        11
+      ],
+      "hierarchical_sizes": [
+        54,
+        58,
+        108,
+        42,
+        49,
+        76,
+        35,
+        18
+      ]
+    }
+  ],
+  "final": {
+    "kmeans": {
+      "silhouette": 0.2591994183877636,
+      "sizes": [
+        81,
+        212,
+        147
+      ]
+    },
+    "hierarchical": {
+      "silhouette": 0.2546567404941345,
+      "sizes": [
+        262,
+        125,
+        53
+      ]
+    },
+    "kmeans_k2": {
+      "silhouette": 0.2903284869973543,
+      "sizes": [
+        252,
+        188
+      ]
+    },
+    "hierarchical_k2": {
+      "silhouette": 0.25849531748001764,
+      "sizes": [
+        262,
+        178
+      ]
+    },
+    "ari_kmeans_hierarchical_k3": 0.44359860597350825,
+    "ari_kmeans_hierarchical_k2": 0.6389458877668904
+  },
+  "stability": {
+    "seed_ari_mean": 0.9943191937877023,
+    "seed_ari_min": 0.9679040219796282,
+    "seed_ari_max": 1.0,
+    "subsample_ari_mean": 0.9950783789264828,
+    "subsample_ari_min": 0.9662041453249194,
+    "subsample_ari_max": 1.0
+  },
+  "pca_explained_variance": [
+    0.4407775178570069,
+    0.27194917148586895
+  ],
+  "sensitivity": [
+    {
+      "Scenario": "Baseline: log1p + scale, all clients",
+      "n": 440,
+      "k": 3,
+      "K-means silhouette": 0.2591994183877636,
+      "ARI vs. baseline labels": 1.0
+    },
+    {
+      "Scenario": "No log: scale raw spending, all clients",
+      "n": 440,
+      "k": 3,
+      "K-means silhouette": 0.5482872649700601,
+      "ARI vs. baseline labels": 0.08227834903810399
+    },
+    {
+      "Scenario": "Log1p + scale, IQR-flagged clients removed",
+      "n": 398,
+      "k": 3,
+      "K-means silhouette": 0.23102580088223842,
+      "ARI vs. baseline labels": 0.44765526721505605
+    },
+    {
+      "Scenario": "Baseline representation, alternative k=2",
+      "n": 440,
+      "k": 2,
+      "K-means silhouette": 0.2903284869973543,
+      "ARI vs. baseline labels": 0.5476772144640288
+    }
+  ],
+  "profile": {
+    "1": {
+      "n": 212,
+      "mean_total_spending": 21081.189,
+      "median_total_spending": 16496.0,
+      "mean_Fresh": 11992.594,
+      "median_Fresh": 9635.0,
+      "share_Fresh": 0.569,
+      "mean_Milk": 1995.429,
+      "median_Milk": 1598.5,
+      "share_Milk": 0.095,
+      "mean_Grocery": 2496.915,
+      "median_Grocery": 2151.0,
+      "share_Grocery": 0.118,
+      "mean_Frozen": 3277.84,
+      "median_Frozen": 2151.0,
+      "share_Frozen": 0.155,
+      "mean_Detergents_Paper": 425.906,
+      "median_Detergents_Paper": 274.5,
+      "share_Detergents_Paper": 0.02,
+      "mean_Delicassen": 892.505,
+      "median_Delicassen": 686.0,
+      "share_Delicassen": 0.042
+    },
+    "2": {
+      "n": 81,
+      "mean_total_spending": 29303.395,
+      "median_total_spending": 23225.0,
+      "mean_Fresh": 2869.185,
+      "median_Fresh": 1454.0,
+      "share_Fresh": 0.098,
+      "mean_Milk": 7099.444,
+      "median_Milk": 6264.0,
+      "share_Milk": 0.242,
+      "mean_Grocery": 12458.975,
+      "median_Grocery": 10487.0,
+      "share_Grocery": 0.425,
+      "mean_Frozen": 607.198,
+      "median_Frozen": 388.0,
+      "share_Frozen": 0.021,
+      "mean_Detergents_Paper": 5487.321,
+      "median_Detergents_Paper": 4196.0,
+      "share_Detergents_Paper": 0.187,
+      "mean_Delicassen": 781.272,
+      "median_Delicassen": 436.0,
+      "share_Delicassen": 0.027
+    },
+    "3": {
+      "n": 147,
+      "mean_total_spending": 52902.81,
+      "median_total_spending": 36663.0,
+      "mean_Fresh": 17042.837,
+      "median_Fresh": 12126.0,
+      "share_Fresh": 0.322,
+      "mean_Milk": 10559.667,
+      "median_Milk": 7184.0,
+      "share_Milk": 0.2,
+      "mean_Grocery": 13333.599,
+      "median_Grocery": 9965.0,
+      "share_Grocery": 0.252,
+      "mean_Frozen": 4133.095,
+      "median_Frozen": 2005.0,
+      "share_Frozen": 0.078,
+      "mean_Detergents_Paper": 4987.02,
+      "median_Detergents_Paper": 3378.0,
+      "share_Detergents_Paper": 0.094,
+      "mean_Delicassen": 2846.592,
+      "median_Delicassen": 2005.0,
+      "share_Delicassen": 0.054
+    }
+  },
+  "separation_rank": {
+    "Fresh": 0.86,
+    "Grocery": 0.849,
+    "Detergents_Paper": 0.845,
+    "Milk": 0.808,
+    "Frozen": 0.806,
+    "Delicassen": 0.698
+  },
+  "channel_crosstab": {
+    "Horeca": {
+      "1": 209,
+      "2": 33,
+      "3": 56
+    },
+    "Retail": {
+      "1": 3,
+      "2": 48,
+      "3": 91
+    }
+  },
+  "channel_row_pct": {
+    "Horeca": {
+      "1": 98.6,
+      "2": 40.7,
+      "3": 38.1
+    },
+    "Retail": {
+      "1": 1.4,
+      "2": 59.3,
+      "3": 61.9
+    }
+  },
+  "region_crosstab": {
+    "Lisbon": {
+      "1": 40,
+      "2": 14,
+      "3": 23
+    },
+    "Oporto": {
+      "1": 26,
+      "2": 10,
+      "3": 11
+    },
+    "Other": {
+      "1": 146,
+      "2": 57,
+      "3": 113
+    }
+  },
+  "region_row_pct": {
+    "Lisbon": {
+      "1": 18.9,
+      "2": 17.3,
+      "3": 15.6
+    },
+    "Oporto": {
+      "1": 12.3,
+      "2": 12.3,
+      "3": 7.5
+    },
+    "Other": {
+      "1": 68.9,
+      "2": 70.4,
+      "3": 76.9
+    }
+  },
+  "chi_square": {
+    "channel": {
+      "stat": 178.3967446285638,
+      "p": 1.82658172899598e-39
+    },
+    "region": {
+      "stat": 3.435612443487275,
+      "p": 0.48773590251881593
+    }
+  },
+  "versions": {
+    "python": "3.11.9",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.1"
+  }
+}

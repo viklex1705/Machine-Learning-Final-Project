@@ -1,0 +1,5 @@
+Scenario,n,k,K-means silhouette,ARI vs. baseline labels
+"Baseline: log1p + scale, all clients",440,3,0.2591994183877636,1.0
+"No log: scale raw spending, all clients",440,3,0.5482872649700601,0.08227834903810399
+"Log1p + scale, IQR-flagged clients removed",398,3,0.23102580088223842,0.44765526721505605
+"Baseline representation, alternative k=2",440,2,0.2903284869973543,0.5476772144640288

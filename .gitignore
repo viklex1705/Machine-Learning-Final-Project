@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Local execution artifacts
+*.log
+pipeline_*.txt
+notebook_check*.txt
+
+# Course material; do not publish without permission
+Final Project Intro to ML.pdf
